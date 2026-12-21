@@ -28,6 +28,7 @@ export default defineNuxtConfig({
     registrationOpen: true,
     session: {
       name: 'consolida-session',
+      password: '',
       maxAge: 60 * 60 * 24 * 30,
     },
   },
