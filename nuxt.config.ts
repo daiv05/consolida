@@ -41,6 +41,7 @@ export default defineNuxtConfig({
         'X-Frame-Options': 'DENY',
         'Strict-Transport-Security': 'max-age=31536000',
         'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
+        'Content-Security-Policy': "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
       },
     },
     '/app/**': { ssr: false },
